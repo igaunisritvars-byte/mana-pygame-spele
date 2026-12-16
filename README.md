@@ -40,7 +40,7 @@ pip install pygame
 
 Palaid spēli:
 
-python main.py
+python PD.py
 
 ## Spēles iespējas
 
