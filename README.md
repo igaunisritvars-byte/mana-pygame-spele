@@ -64,4 +64,4 @@ Pygame
 
 ## Autors
 
-Spēle izveidota kā Python programmēšanas projekts.
+Ritvars Igaunis 10B
