@@ -1,6 +1,6 @@
 # mana-pygame-spele
 
-: Dodge the Block
+- **Dodge the Block**
 
 ## Par spēli
 
