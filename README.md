@@ -24,11 +24,11 @@ Lai sāktu spēli no jauna, jānospiež R.
 
 ## Nepieciešamās programmas
 
-Lai palaistu spēli, nepieciešams:
+### Lai palaistu spēli, nepieciešams:
 
-Python 3
+- **Python 3**
 
-Pygame bibliotēka
+- **Pygame bibliotēka**
 
 ## Instalēšana
 
@@ -58,10 +58,10 @@ Iespēja sākt spēli no jauna.
 
 ## Izmantotās tehnoloģijas
 
-Python
+- **Python**
 
-Pygame
+- **Pygame**
 
 ## Autors
 
-Ritvars Igaunis 10B
+- **Ritvars Igaunis 10B**
