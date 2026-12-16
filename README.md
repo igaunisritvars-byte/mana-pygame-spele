@@ -56,12 +56,6 @@ Spēles beigu ekrāns.
 
 Iespēja sākt spēli no jauna.
 
-## Izmantotās tehnoloģijas
-
-- **Python**
-
-- **Pygame**
-
 ## Autors
 
 - **Ritvars Igaunis 10B**
